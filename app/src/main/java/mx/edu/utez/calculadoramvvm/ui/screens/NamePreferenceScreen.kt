@@ -74,7 +74,7 @@ fun NamePreferenceScreen(navController: NavController, viewModel: LoginViewModel
         if (isSaved && nameState.isNotBlank()) {
             Text("Bienvenido de nuevo, $nameState ")
         } else {
-            Text("No te topo")
+            Text("No te recuerdo")
         }
     }
 }

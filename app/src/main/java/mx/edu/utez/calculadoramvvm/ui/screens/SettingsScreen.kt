@@ -1,5 +1,3 @@
-package mx.edu.utez.calculadoramvvm.ui.screens
-
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -31,6 +29,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
+import mx.edu.utez.calculadoramvvm.viewmodel.SettingsViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -55,13 +54,13 @@ fun SettingsScreen(
             )
         }
     ) { paddingValues ->
-        
+
         Column(
             modifier = Modifier
                 .padding(paddingValues)
                 .padding(16.dp)
         ) {
-            
+
             // --- 1. Switch Modo Oscuro ---
             SettingRow(
                 title = "Modo Oscuro",
